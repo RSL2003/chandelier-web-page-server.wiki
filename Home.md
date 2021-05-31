@@ -7,4 +7,4 @@ This is a python website using flask to create a active interface between client
 2. The ability for this to be used with almost any system
 3. Future updates to our system being simple to make
 ## Requirements
-
+[Requirements](https://github.com/RSL2003/chandelier-web-page-server/wiki/Requirements)
